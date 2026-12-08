@@ -101,6 +101,6 @@ powershell -NoProfile -ExecutionPolicy Bypass -File scripts\Build-ShifRator3Pack
 
 Старые Win32-пути к `F:\ShifRator` и пользовательскому каталогу Embarcadero
 заменены project-local ссылками. Заголовки и import-библиотеки Boost берутся
-из `$(BDS)\include\boost` и `$(BDS)\lib\boost`. Неактивные Win64-настройки,
+из `$(BDSINCLUDE)\boost_1_70` и `$(BDS)\lib\win32c\release`. Неактивные Win64-настройки,
 включая прежний `F:\ShifRator3\Win64`, намеренно не изменены: поддерживаемая
 Release-платформа этой автоматизации — только Win32.

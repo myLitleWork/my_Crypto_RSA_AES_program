@@ -28,10 +28,10 @@ $requiredInputs = @(
     'runtime\myCrypto.dll',
     'deployment\ShifRator3Portable\Verify-Package.cmd',
     'deployment\ShifRator3Portable\Verify-Package.ps1',
-    (Join-Path $bdsRoot 'lib\boost\libboost_serialization-bcb32c-d-x32-1_70.lib'),
-    (Join-Path $bdsRoot 'lib\boost\libboost_serialization-bcb32c-mt-d-x32-1_70.lib'),
-    (Join-Path $bdsRoot 'lib\boost\libboost_serialization-bcb32c-mt-sd-x32-1_70.lib'),
-    (Join-Path $bdsRoot 'lib\boost\libboost_serialization-bcb32c-sd-x32-1_70.lib')
+    (Join-Path $bdsRoot 'lib\win32c\release\libboost_serialization-bcb32c-d-x32-1_70.lib'),
+    (Join-Path $bdsRoot 'lib\win32c\release\libboost_serialization-bcb32c-mt-d-x32-1_70.lib'),
+    (Join-Path $bdsRoot 'lib\win32c\release\libboost_serialization-bcb32c-mt-sd-x32-1_70.lib'),
+    (Join-Path $bdsRoot 'lib\win32c\release\libboost_serialization-bcb32c-sd-x32-1_70.lib')
 )
 $preflight = & $resolve -ScriptName 'Test-VclReleasePrerequisites.ps1' -StartPath $project
 $preflightArgs = @{

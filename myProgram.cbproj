@@ -158,8 +158,8 @@
         <UsePackages>false</UsePackages>
         <DynamicRTL>false</DynamicRTL>
         <LinkPackageStatics>rtl.lib;vcl.lib;vclx.lib;VclSmp.lib</LinkPackageStatics>
-        <ILINK_LibraryPath>$(BDS)\lib\boost;$(ILINK_LibraryPath)</ILINK_LibraryPath>
-        <IncludePath>$(BDS)\include\boost;$(BDS)\include\boost\archive;$(IncludePath)</IncludePath>
+        <ILINK_LibraryPath>$(BDS)\lib\win32c\release;$(ILINK_LibraryPath)</ILINK_LibraryPath>
+        <IncludePath>$(BDSINCLUDE)\boost_1_70;$(IncludePath)</IncludePath>
         <VerInfo_Release>3</VerInfo_Release>
         <VerInfo_Keys>CompanyName=;FileDescription=$(MSBuildProjectName);FileVersion=3.0.3.0;InternalName=;LegalCopyright=;LegalTrademarks=;OriginalFilename=;ProgramID=com.embarcadero.$(MSBuildProjectName);ProductName=$(MSBuildProjectName);ProductVersion=3.0.0.0;Comments=sg-</VerInfo_Keys>
         <VerInfo_MajorVer>3</VerInfo_MajorVer>
